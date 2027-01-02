@@ -147,3 +147,16 @@ spec:
               mode: Terminate
               certificateRefs:
                 - name: immich-homelab-evilcyborgdrone-com-tls
+
+          # REITTI LISTENER
+          - name: reitti-homelab-evilcyborgdrone-com-https
+            hostname: "reitti.homelab.evilcyborgdrone.com"
+            port: 443
+            protocol: HTTPS
+            allowedRoutes:
+              namespaces:
+                from: All
+            tls:
+              mode: Terminate
+              certificateRefs:
+                - name: reitti-homelab-evilcyborgdrone-com-tls
